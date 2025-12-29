@@ -1,0 +1,21 @@
+# WordPress Core
+wp-admin/
+wp-includes/
+/wp-*.php
+/xmlrpc.php
+/license.txt
+/readme.html
+
+# GoDaddy / System mu-plugins (Nguyên nhân gây lỗi)
+wp-content/mu-plugins/
+
+# Config & Database
+wp-config.php
+*.sql
+*.zip
+*.tar.gz
+
+# Assets
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/backup-db/
